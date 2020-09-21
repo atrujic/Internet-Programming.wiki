@@ -41,6 +41,11 @@ Purpose for developing this website is getting familiar with HTML and CSS, as we
 ![Full-Page screenshot](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/full-page.png)
 
 ### Styling for h1 tag
-Before styling h1 tag: ![h1 before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-before.png)
-Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-styles.png)
-After applying styles: <br /> ![After applying styles](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-after.png)
+Before: ![h1 before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-before.png)
+Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-styles.png) <br />
+After: <br /> ![After applying styles](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-after.png)
+
+### Styling for img tag
+Before: ![Img before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/img-before.png)
+Styles applied: <br /> ![Styles Applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/img-styles.png) <br />
+After: <br /> ![Img after](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/img-after.png)
