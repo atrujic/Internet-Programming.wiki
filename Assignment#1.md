@@ -49,3 +49,18 @@ After: <br /> ![After applying styles](https://github.com/atrujic/Internet-Progr
 Before: ![Img before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/img-before.png)
 Styles applied: <br /> ![Styles Applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/img-styles.png) <br />
 After: <br /> ![Img after](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/img-after.png)
+
+### Styling for div - tribute text
+Before: ![Tribute before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/tribute-before.png)
+Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/tribute-styles.png) <br />
+After: <br /> ![Tribute after](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/tribute-after.png)
+
+### Styling for div - social media links
+Before: ![Social before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/social-before.png)
+Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/social-styles.png) <br />
+After: <br /> ![Tribute after](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/social-after.png)
+
+### Styling for footer
+Before: ![Footer before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/footer-before.png)
+Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/footer-styles.png) <br />
+After: <br /> ![Tribute after](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/footer-after.png)
