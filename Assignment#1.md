@@ -39,3 +39,5 @@ Data used for this website is a basic information about Lionel Messi, which you 
 ### Purpose of the development
 Purpose for developing this website is getting familiar with HTML and CSS, as well as paying the tribute to the best football player. 
 
+## Results
+![Full-Page screenshot](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/full-page.png)
