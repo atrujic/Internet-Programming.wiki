@@ -72,4 +72,5 @@ In this project we made a simple website about Lionel Messi, using HTML and CSS.
 Future work can include adding more content to the website, adding new tags and even including JavaScript to make the website dynamic.
 
 ## References 
-HTML. Retrieved September 20, 2020, from https://www.w3schools.com/
+HTML. Retrieved September 20, 2020, from https://www.w3schools.com/ <br />
+Lionel Messi. (2020, September 18). Retrieved September 21, 2020, from https://en.wikipedia.org/wiki/Lionel_Messi
