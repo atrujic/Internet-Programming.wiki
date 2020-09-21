@@ -1,4 +1,4 @@
-# Lionel Messi 
+# Assignment #1 - Website design
 
 ## Abstract
 This project is a one-page tribute website for the best football player, Lionel Messi. The website is made using HTML and CSS only, without any third party libraries or JavaScript. 
