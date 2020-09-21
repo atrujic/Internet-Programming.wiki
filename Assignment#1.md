@@ -27,9 +27,7 @@ alt - Specifies an alternate text for the image, if the image for some reason ca
 
 ## Methodology
 ### Tools used for development
-To develop this website we used HTML and CSS, which are the fundamental tools for building websites. As an IDE, I used Visual Studio Code which helps write HTML and CSS faster as it has auto-completion built in. Usage of Visual Studio Code or any other IDE is not required, as HTML and CSS can both be written in notepad. 
-### Programming Language
-As mentioned in the Introduction section, we used HTML and CSS to develop this website. HTML is used to build a skeleton and content of the website, while CSS is used for styling it and making the website more appealing. 
+To develop this website we used HTML and CSS, which are the fundamental tools for building websites. As an IDE (Integrated Development Environment), I used Visual Studio Code which helps write HTML and CSS faster as it has auto-completion built in. Usage of Visual Studio Code or any other IDE is not required, as HTML and CSS can both be written in notepad. 
 ### System Requirements 
 There are no minimum system requirements for developing HTML; you can do it in any text editing program with any type of computer and any operating system. For testing purposes, you will need an HTML5-compliant Web browser application. The latest versions of Google Chrome and Firefox (both freely available online) will work fine for this, as will Internet Explorer 9 or higher.
 ### Environmental Requirements
@@ -41,3 +39,8 @@ Purpose for developing this website is getting familiar with HTML and CSS, as we
 
 ## Results
 ![Full-Page screenshot](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/full-page.png)
+
+### Styling for h1 tag
+Before styling h1 tag: ![h1 before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-before.png)
+Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-styles.png)
+After applying styles: <br /> ![After applying styles](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/h1-after.png)
