@@ -64,3 +64,12 @@ After: <br /> ![Tribute after](https://github.com/atrujic/Internet-Programming/b
 Before: ![Footer before](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/footer-before.png)
 Styles applied: <br /> ![Styles applied](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/footer-styles.png) <br />
 After: <br /> ![Tribute after](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%231/Documentation/footer-after.png)
+
+## Conclusion
+In this project we made a simple website about Lionel Messi, using HTML and CSS. We described what each tag used on the website is used for and how to style it using CSS.
+
+## Future Work 
+Future work can include adding more content to the website, adding new tags and even including JavaScript to make the website dynamic.
+
+## References 
+HTML. Retrieved September 20, 2020, from https://www.w3schools.com/
