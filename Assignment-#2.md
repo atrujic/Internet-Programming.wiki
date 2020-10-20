@@ -27,17 +27,17 @@ Operating System: Windows, Mac or Linux
 Purpose for developing this project is getting familiar with development of a dynamic website using PHP and MySQL.
 
 ## Results
-Fully functional registration/login system using PHP and MySQL. Some of the features include form validation, authentication, protected routes, etc.
 ![Register Page](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%232/Documentation/register.png)
 ![Login Page](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%232/Documentation/login.png)
 ![Home Page 1](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%232/Documentation/home_01.png)
-![Home Page 2](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%232/Documentation/home_2.png)
+![Home Page 2](https://github.com/atrujic/Internet-Programming/blob/master/Assignment%232/Documentation/home_02.png)
 ## Conclusion
-In this project we made a simple website about Lionel Messi, using HTML and CSS. We described what each tag used on the website is used for and how to style it using CSS.
+Fully functional registration/login system using PHP and MySQL. Some of the features include form validation, authentication, protected routes, etc.
 
 ## Future Work 
-Future work can include adding more content to the website, adding new tags and even including JavaScript to make the website dynamic.
+Future work can include better styling of the website, adding more dynamic content, etc.
 
 ## References 
-HTML. Retrieved September 20, 2020, from https://www.w3schools.com/ <br />
-Lionel Messi. (2020, September 18). Retrieved September 21, 2020, from https://en.wikipedia.org/wiki/Lionel_Messi
+https://stackoverflow.com/questions/6326696/connecting-to-mysql-using-php
+https://www.w3schools.com/howto/howto_css_login_form.asp
+https://www.tutorialspoint.com/php/php_mysql_login.htm
