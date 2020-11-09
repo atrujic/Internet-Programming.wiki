@@ -29,12 +29,13 @@ Purpose for developing this project is learning React, which is the most popular
 ![Cart Full](https://github.com/atrujic/phone-store/blob/main/public/documentation/cart-full.png)
 ![Product Added to Cart](https://github.com/atrujic/phone-store/blob/main/public/documentation/product-added-to-cart.png)
 ## Conclusion
-Fully functional registration/login system using PHP and MySQL. Some of the features include form validation, authentication, protected routes, etc.
+A responsive eCommerce web shop for selling mobile phones. Built with React, Netlify and Netlify CMS.
 
 ## Future Work 
-Future work can include better styling of the website, adding more dynamic content, etc.
+Implement checkout, so users can pay for the products with credit/debit card, via paypal, etc... <br>
+Implement authentication system where user can register/login to the shop and get discount on some products.
 
 ## References 
-https://stackoverflow.com/questions/6326696/connecting-to-mysql-using-php
-https://www.w3schools.com/howto/howto_css_login_form.asp
-https://www.tutorialspoint.com/php/php_mysql_login.htm
+https://reactjs.org/
+https://www.netlify.com/
+https://www.netlifycms.org/
