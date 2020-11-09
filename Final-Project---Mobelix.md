@@ -1,6 +1,7 @@
 # Final Project - eCommerce mobile web shop
 
 GitHub: [https://github.com/atrujic/phone-store](https://github.com/atrujic/phone-store)
+Live: [https://mobelix.netlify.app/](https://mobelix.netlify.app/)
 
 ## Abstract
 This project is an eCommerce web application built with [React](https://reactjs.org/), hosted on [Netlify](https://www.netlify.com/) and utilized [Netlify CMS](https://www.netlifycms.org/) as a Content Management System. 
