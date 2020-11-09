@@ -12,7 +12,7 @@ In this project we built an eCommerce web application. More specifically, we bui
 ### Tools used for development
 [React](https://reactjs.org/) - React is an open-source, front end, JavaScript library for building user interfaces or UI components. <br>
 [Netlify](https://www.netlify.com/) - Netlify is a cloud computing company that offers hosting and serverless backend services for web applications and static websites. <br>
-[Netlify](https://www.netlify.com/) - Open source content management
+[Netlify CMS](https://www.netlify.com/) - Open source content management
 ### System Requirements 
 Node.js, Git, Web Browser
 ### Environmental Requirements
