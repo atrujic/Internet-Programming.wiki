@@ -1,6 +1,6 @@
 # Final Project - eCommerce mobile web shop
 
-GitHub: [https://github.com/atrujic/phone-store](https://github.com/atrujic/phone-store)
+GitHub: [https://github.com/atrujic/phone-store](https://github.com/atrujic/phone-store) <br>
 Live: [https://mobelix.netlify.app/](https://mobelix.netlify.app/)
 
 ## Abstract
