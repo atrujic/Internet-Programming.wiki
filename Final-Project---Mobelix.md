@@ -36,6 +36,6 @@ Implement checkout, so users can pay for the products with credit/debit card, vi
 Implement authentication system where user can register/login to the shop and get discount on some products.
 
 ## References 
-https://reactjs.org/
-https://www.netlify.com/
+https://reactjs.org/ <br>
+https://www.netlify.com/ <br>
 https://www.netlifycms.org/
